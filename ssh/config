@@ -7,6 +7,14 @@ Host pi4dev
   HostName pi4-dev.home.stechsolutions.ca
   User ubuntu
 
+# Home Assistant OS VM (VM 356 on pve3): root SSH to the OS itself, keys only.
+# HAOS fixes this port at 22222; port 22 is the SSH add-on, if installed.
+# Above the *.home block, since ssh uses the first value it finds.
+Host homeassistant homeassistant.home.stechsolutions.ca
+  HostName homeassistant.home.stechsolutions.ca
+  User root
+  Port 22222
+
 Host *.home.stechsolutions.ca
   User nelson
 
