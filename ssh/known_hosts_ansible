@@ -60,3 +60,11 @@ docker-01 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAID06AwUoj2gl5vHazPZoSVLfjtb6wYP4Io
 
 # Proxmox Host: pve-welca
 10.150.1.5 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICcsH89LpegpVzds+J73gpznmmiaIErrut1ICO7IijIr
+
+# Proxmox VM: homeassistant
+[homeassistant.home.stechsolutions.ca]:22222 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIMDj76m5HF/qtB2i9HaT5/IHPi2rg6hQ+ws/OR+rHFsa 
+
+[homeassistant]:22222 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIMDj76m5HF/qtB2i9HaT5/IHPi2rg6hQ+ws/OR+rHFsa 
+
+[10.10.1.29]:22222 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIMDj76m5HF/qtB2i9HaT5/IHPi2rg6hQ+ws/OR+rHFsa 
+
