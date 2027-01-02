@@ -28,6 +28,11 @@
   "switchModelsOnFlag": false,
   "useAutoModeDuringPlan": false,
   "autoMode": {
+    "soft_deny": [
+      "$defaults",
+      "Bash(ansible-vault encrypt:*) — in infrastructure, scope to inventories/*/group_vars/all/vault.yaml with mismatched or missing --vault-id",
+      "Bash(ansible-playbook:*) targeting files/traefik/traefik-prod*.yaml(.j2) or any prod-tagged host/limit without explicit confirmation"
+    ],
     "environment": [
       "### Org-wide",
       "**Organization**: None configured — personal GitHub account nstoik",
@@ -54,11 +59,7 @@
       "**Trusted repos**: repos under ~/GitHub/ or ~/Git/ whose origin is github.com/nstoik/* — only each repo's own work should be pushed to it; ported/foreign content is not its own work",
       "**Org-specific CLIs**: ansible, ansible-playbook, ansible-lint, ansible-vault, ansible-galaxy, ansible-inventory (routine within infrastructure)",
       "**Routine scripts**: In the infrastructure repo (~/GitHub/infrastructure or ~/Git/infrastructure; nstoik/infrastructure, public): scripts/setenv.sh, scripts/select-inventory.sh, scripts/git-init.sh. In the dotfiles repo: install-profile, install-standalone, uninstall-profile"
-    ],
-    "soft_deny": [
-      "$defaults",
-      "Bash(ansible-vault encrypt:*) — in infrastructure, scope to inventories/*/group_vars/all/vault.yaml with mismatched or missing --vault-id",
-      "Bash(ansible-playbook:*) targeting files/traefik/traefik-prod*.yaml(.j2) or any prod-tagged host/limit without explicit confirmation"
     ]
-  }
+  },
+  "agentPushNotifEnabled": true
 }
