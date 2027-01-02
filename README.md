@@ -25,7 +25,7 @@ git submodule update --init
 
 Install a predefined profile:
 ```bash
-./install-profile <profile>        # client, server, or workstation
+./install-profile <profile>        # client, server, controller, or workstation
 ```
 
 Install individual configs:
@@ -60,6 +60,7 @@ See [docs/local-llm-stack.md](docs/local-llm-stack.md) for the Ollama + Continue
 ```
 meta/profiles
 ├── client
+├── controller   # server + known_hosts_ansible (the Ansible controller, ops)
 ├── server
 └── workstation
 ```
